@@ -1,0 +1,69 @@
+ q1#sum of numbers code : 
+
+a=float(input("Enter First Number :"))
+b=float(input("Enter Second NUmber :"))
+
+sum=a+b
+
+print("SUm of the given two numbers is : ",sum)
+
+
+
+q2#prime code :
+
+num=int(input("Enter a number to know whether prime or not :"))
+
+if(num<=1):
+    print("Not a prime")
+else:
+    for i in range(2,num):
+        if(num%i==0):
+            print("Not a prime")
+            break
+    else:
+        print("It is a prime number")
+
+
+
+q3#palindrome code:
+
+num=int(input("Enter a number to know palindrome or not :"))
+temp=num
+rev=0
+
+while(num>0):
+    digit=num%10
+    rev=rev*10+digit
+    num=num//10
+
+if(temp==rev):
+    print("it is palindrome")
+else:
+    print("Not a palindrome")
+
+
+
+q4#facotriaol code : 
+
+num=int(input("Enter a number to know its factorial"))
+
+fact=1
+for i in range(1,num+1):
+    fact=fact*i
+
+print("the factorial of ",num,"is :",fact)
+
+
+
+q5#fibonacci code :
+
+num=int(input("Enter the range of fibonacci : "))
+
+a=0
+b=1
+
+for i in range(num):
+    print(a, end=" ")
+    c=a+b
+    a=b
+    b=c
